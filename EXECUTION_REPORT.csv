@@ -1,0 +1,27 @@
+experiment,notebook,title,module,local_execution,code_cells,elapsed_seconds
+1,01_Simulation_of_a_Multi_Sensor_IoT_Environment_for_Smart_Monitoring.ipynb,Simulation of a Multi-Sensor IoT Environment for Smart Monitoring,IoT fundamentals and data acquisition,PASS,3,0.81
+2,02_Design_of_a_Virtual_IoT_Gateway_for_Heterogeneous_Device_Integration.ipynb,Design of a Virtual IoT Gateway for Heterogeneous Device Integration,IoT fundamentals and data acquisition,PASS,3,0.0
+3,03_Multi_Format_IoT_Telemetry_Acquisition_and_Data_Transformation.ipynb,Multi-Format IoT Telemetry Acquisition and Data Transformation,IoT fundamentals and data acquisition,PASS,3,0.01
+4,04_Simulation_of_Cloud_Based_IoT_Data_Ingestion_Architecture.ipynb,Simulation of Cloud-Based IoT Data Ingestion Architecture,IoT fundamentals and data acquisition,PASS,3,0.01
+5,05_Performance_Evaluation_of_Edge_to_Cloud_IoT_Communication.ipynb,Performance Evaluation of Edge-to-Cloud IoT Communication,IoT fundamentals and data acquisition,PASS,3,0.15
+6,06_Automated_Data_Quality_Assessment_and_Cleansing_of_IoT_Telemetry.ipynb,Automated Data Quality Assessment and Cleansing of IoT Telemetry,IoT data preprocessing,PASS,3,0.23
+7,07_Intelligent_Missing_Data_Reconstruction_in_IoT_Time_Series_Streams.ipynb,Intelligent Missing Data Reconstruction in IoT Time-Series Streams,IoT data preprocessing,PASS,3,0.09
+8,08_Statistical_Anomaly_Detection_in_Multivariate_IoT_Sensor_Networks.ipynb,Statistical Anomaly Detection in Multivariate IoT Sensor Networks,IoT data preprocessing,PASS,3,0.22
+9,09_Noise_Suppression_and_Signal_Enhancement_in_IoT_Sensor_Data.ipynb,Noise Suppression and Signal Enhancement in IoT Sensor Data,IoT data preprocessing,PASS,3,0.13
+10,10_Adaptive_Normalization_and_Standardization_of_IoT_Telemetry.ipynb,Adaptive Normalization and Standardization of IoT Telemetry,IoT data preprocessing,PASS,3,1.04
+11,11_Temporal_Feature_Engineering_for_Intelligent_IoT_Analytics.ipynb,Temporal Feature Engineering for Intelligent IoT Analytics,IoT data preprocessing,PASS,3,0.17
+12,12_Simulation_of_an_AWS_Style_Cloud_IoT_Analytics_Pipeline.ipynb,Simulation of an AWS-Style Cloud IoT Analytics Pipeline,Cloud-based analytics,PASS,3,0.09
+13,13_Virtual_Implementation_of_Azure_IoT_Hub_Device_Management_Architecture.ipynb,Virtual Implementation of Azure IoT Hub Device Management Architecture,Cloud-based analytics,PASS,3,0.0
+14,14_Simulation_of_Google_Cloud_Pub_Sub_Based_IoT_Analytics.ipynb,Simulation of Google Cloud Pub/Sub-Based IoT Analytics,Cloud-based analytics,PASS,3,0.0
+15,15_Design_of_a_Cloud_Style_Time_Series_Database_for_IoT_Monitoring.ipynb,Design of a Cloud-Style Time-Series Database for IoT Monitoring,Cloud-based analytics,PASS,3,0.09
+16,16_Development_of_an_Interactive_Cloud_Based_IoT_Analytics_Dashboard.ipynb,Development of an Interactive Cloud-Based IoT Analytics Dashboard,Cloud-based analytics,PASS,3,0.85
+17,17_Simulation_of_Apache_Kafka_Based_Distributed_IoT_Event_Streaming.ipynb,Simulation of Apache Kafka-Based Distributed IoT Event Streaming,Real-time analytics,PASS,3,0.0
+18,18_Emulation_of_Apache_Flink_Based_Stateful_Stream_Processing.ipynb,Emulation of Apache Flink-Based Stateful Stream Processing,Real-time analytics,PASS,3,0.16
+19,19_Real_Time_Complex_Event_Processing_for_IoT_Alert_Generation.ipynb,Real-Time Complex Event Processing for IoT Alert Generation,Real-time analytics,PASS,3,0.36
+20,20_Intelligent_Anomaly_Detection_in_Continuous_Industrial_IoT_Streams.ipynb,Intelligent Anomaly Detection in Continuous Industrial IoT Streams,Real-time analytics,PASS,3,0.61
+21,21_Parallel_IoT_Stream_Processing_and_Performance_Benchmarking.ipynb,Parallel IoT Stream Processing and Performance Benchmarking,Real-time analytics,PASS,3,0.86
+22,22_Implementation_of_TLS_Based_Secure_IoT_Telemetry_Communication.ipynb,Implementation of TLS-Based Secure IoT Telemetry Communication,IoT security,PASS,3,0.18
+23,23_Cryptographic_Integrity_Verification_of_IoT_Data_Transactions.ipynb,Cryptographic Integrity Verification of IoT Data Transactions,IoT security,PASS,3,0.0
+24,24_Identity_Based_Authentication_and_Role_Based_Authorization_of_IoT_Devices.ipynb,Identity-Based Authentication and Role-Based Authorization of IoT Devices,IoT security,PASS,3,0.0
+25,25_Design_of_a_Fault_Tolerant_Multi_Service_IoT_Analytics_Architecture.ipynb,Design of a Fault-Tolerant Multi-Service IoT Analytics Architecture,End-to-end solutions,PASS,3,0.0
+26,26_Development_of_an_End_to_End_Intelligent_Industrial_IoT_Monitoring_and_Predictive_Maintenance_System.ipynb,Development of an End-to-End Intelligent Industrial IoT Monitoring and Predictive Maintenance System,End-to-end solutions,PASS,3,0.35
