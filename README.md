@@ -45,3 +45,6 @@ The cloud-vendor, Kafka and Flink experiments are **simplified local architectur
 See EXECUTION_REPORT.csv for local Python execution results. Runtime-dependent times and crypto keys/tags may differ. Colab execution is a separate environment test.
 
 Execute all in Colab using [00_Run_All_26_in_Google_Colab.ipynb](00_Run_All_26_in_Google_Colab.ipynb). This runner requires mounting your Google Drive and saves separate outputs.
+
+## Google Colab execution verified
+All 26 experiments passed in a Google Colab CPU runtime on 22 December 2026 (81.80 seconds total recorded per-notebook elapsed time, excluding setup/Drive mount). See the [actual Colab execution report](COLAB_EXECUTION_REPORT.csv). The committed notebooks retain the locally verified outputs; they contain the same experimental code executed on Colab. The named cloud platforms, Kafka and Flink remain educational simulations as documented above.
